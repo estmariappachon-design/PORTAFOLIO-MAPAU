@@ -1,0 +1,158 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Palanquin', sans-serif;
+background:#F4F5F7;
+}
+
+/* TOPBAR */
+
+.topbar{
+border-bottom:2px solid #8BB2FD;
+padding:15px 0;
+}
+
+.nav-container{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:90px;
+}
+
+.logo{
+font-family:'Nanum Pen Script', cursive;
+font-size:50px;
+color:#EBC351;
+}
+
+.nav-links{
+display:flex;
+gap:40px;
+align-items:center;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#061685;
+font-weight:600;
+}
+
+.star{
+width:30px;
+}
+
+/* HERO */
+
+.projects-hero{
+text-align:center;
+padding:40px 0;
+}
+
+.main-title{
+font-family:'Montserrat Alternates', sans-serif;
+font-size:80px;
+color:#061685;
+}
+
+.subtitle{
+color:#7A7A7A;
+}
+
+/* SECTION */
+
+.carousel-section{
+padding:40px 0;
+text-align:center;
+}
+
+.section-title{
+color:#061685;
+margin-bottom:30px;
+}
+
+.section-title span{
+font-weight:700;
+}
+
+.carousel{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:20px;
+}
+
+.carousel-track{
+display:flex;
+gap:30px;
+overflow:hidden;
+}
+
+.card{
+position:relative;
+width:250px;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,0.15);
+cursor:pointer;
+}
+
+.card img{
+width:100%;
+display:block;
+}
+
+/* FAVORITO */
+
+.fav-icon{
+position:absolute;
+top:10px;
+right:10px;
+width:25px;
+z-index:3;
+cursor:pointer;
+}
+
+/* HOVER */
+
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.7);
+color:white;
+display:flex;
+align-items:center;
+justify-content:center;
+opacity:0;
+transition:0.3s;
+text-align:center;
+padding:10px;
+}
+
+.card:hover .overlay{
+opacity:1;
+}
+
+/* ARROWS */
+
+.arrow{
+background:#EDEDED;
+border:none;
+font-size:30px;
+padding:10px 15px;
+border-radius:50%;
+cursor:pointer;
+}
+
+/* FOOTER */
+
+.footer{
+border-top:2px solid #8BB2FD;
+padding:15px 0;
+display:flex;
+justify-content:center;
+gap:40px;
+}

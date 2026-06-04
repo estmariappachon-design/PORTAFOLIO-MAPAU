@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Proyectos | Ma Pau</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@700&family=Nanum+Pen+Script&family=Palanquin:wght@400;600&family=Palanquin+Dark:wght@500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- MODEL VIEWER -->
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js">
+    </script>
+
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <div class="nav-container">
+
+            <div class="logo">
+                <a href="index.html" style="text-decoration:none; color:inherit;">
+                    MA PAU
+                </a>
+            </div>
+
+            <nav class="nav-links">
+
+                <a href="proyectos.html" class="active">Proyectos</a>
+
+                <a href="sobremi.html">Sobre mí</a>
+
+                <a href="contacto.html">Contacto</a>
+
+                <a href="fav.html">
+                    <img src="img/fav.png" class="star" alt="Favoritos">
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="projects-hero">
+
+        <h1 class="projects-title">
+            PROYECTOS
+        </h1>
+    </section>
+
+
+
+    <!-- ================= MODELADOS ================= -->
+
+    <section class="carousel-section modelados">
+
+        <h2 class="section-title">
+            MODELADOS
+        </h2>
+
+        <p class="featured-text">
+            Modelado destacado
+        </p>
+
+
+        <!-- IMAGEN CLICKABLE -->
+
+        <div class="featured-image model-click">
+
+            <img src="img/mod2.png" alt="Modelado destacado" onclick="openModelViewer()">
+
+        </div>
+
+
+        <!-- MODAL 3D -->
+
+        <div class="model-modal" id="modelModal">
+
+            <div class="model-container">
+
+                <span class="close-model" onclick="closeModelViewer()">
+                    ✕
+                </span>
+
+                <model-viewer src="https://estmariappachon-design.github.io/prueba/pez%20(1).glb" auto-rotate
+                    camera-controls shadow-intensity="1" exposure="1" style="width:100%; height:100%;">
+
+                </model-viewer>
+
+            </div>
+
+        </div>
+        <!-- MODAL 3D TELÉFONO -->
+
+        <div class="model-modal" id="phoneModal">
+
+            <div class="model-container">
+
+                <span class="close-model" onclick="closePhoneViewer()">
+                    ✕
+                </span>
+
+                <model-viewer src="https://estmariappachon-design.github.io/Telefono/telefono.glb" auto-rotate
+                    camera-controls shadow-intensity="1" exposure="1" style="width:100%; height:100%;">
+
+                </model-viewer>
+
+            </div>
+
+        </div>
+
+        <!-- MODAL 3D PLANTA -->
+
+        <div class="model-modal" id="plantModal">
+
+            <div class="model-container">
+
+                <span class="close-model" onclick="closePlantViewer()">
+                    ✕
+                </span>
+
+                <model-viewer src="https://estmariappachon-design.github.io/PlantaCarnivora/Planta.glb" auto-rotate
+                    camera-controls shadow-intensity="1" exposure="1" style="width:100%; height:100%;">
+
+                </model-viewer>
+
+            </div>
+
+        </div>
+
+        <!-- MODAL 3D MOSAICO -->
+
+        <div class="model-modal" id="mosaicModal">
+
+            <div class="model-container">
+
+                <span class="close-model" onclick="closeMosaicViewer()">
+                    ✕
+                </span>
+
+                <model-viewer src="https://estmariappachon-design.github.io/CartaMosaico/cartamosaico.glb" auto-rotate
+                    camera-controls shadow-intensity="1" exposure="1" style="width:100%; height:100%;">
+
+                </model-viewer>
+
+            </div>
+
+        </div>
+
+        <!-- MODAL 3D FOCUS -->
+
+        <div class="model-modal" id="focusModal">
+
+            <div class="model-container">
+
+                <span class="close-model" onclick="closeFocusViewer()">
+                    ✕
+                </span>
+
+                <model-viewer src="https://estmariappachon-design.github.io/Focus/focus.glb" auto-rotate camera-controls
+                    shadow-intensity="1" exposure="1" style="width:100%; height:100%;">
+
+                </model-viewer>
+
+            </div>
+
+        </div>
+
+        <!-- MODAL 3D ICEBERG -->
+
+        <div class="model-modal" id="icebergModal">
+
+            <div class="model-container">
+
+                <span class="close-model" onclick="closeIcebergViewer()">
+                    ✕
+                </span>
+
+                <model-viewer src="https://estmariappachon-design.github.io/pingui/Pinguinos.glb" auto-rotate
+                    camera-controls shadow-intensity="1" exposure="1" style="width:100%; height:100%;">
+
+                </model-viewer>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CARRUSEL -->
+
+        <div class="carousel">
+
+            <button class="arrow left" aria-label="Anterior">
+                &#10094;
+            </button>
+
+            <div class="carousel-track">
+
+                <div class="card-project" onclick="openPhoneViewer()">
+
+                    <img src="img/mod1.png" alt="Vintage Phone">
+                    <span class="click-3d">Ver en 3D</span>
+
+                    <img src="img/fav1.png" class="fav-icon"
+                        onclick="event.stopPropagation();toggleFav(this,'img/mod1.png','model')"
+                        alt="Agregar a favoritos">
+
+                    <div class="overlay">
+                        Vintage Phone
+                    </div>
+
+                </div>
+
+                <div class="card-project" onclick="openModelViewer()">
+
+                    <img src="img/mod2.png" alt="Sopa de Pescado">
+                    <span class="click-3d">Ver en 3D</span>
+
+                    <img src="img/fav1.png" class="fav-icon"
+                        onclick="event.stopPropagation();toggleFav(this,'img/mod2.png','model')"
+                        alt="Agregar a favoritos">
+
+                    <div class="overlay">
+                        Sopa de Pescado
+                    </div>
+
+                </div>
+
+                <div class="card-project" onclick="openPlantViewer()">
+
+                    <img src="img/mod3.png" alt="Planta Carnivora - Plants vs Zombies">
+                    <span class="click-3d">Ver en 3D</span>
+
+                    <img src="img/fav1.png" class="fav-icon"
+                        onclick="event.stopPropagation();toggleFav(this,'img/mod3.png','model')"
+                        alt="Agregar a favoritos">
+
+                    <div class="overlay">
+                        Planta Carnivora - Plants vs Zombies
+                    </div>
+
+                </div>
+
+
+
+
+
+                <div class="card-project">
+
+                    <img src="img/mod4.png" alt="Royal Quest Sword">
+
+                    <img src="img/fav1.png" class="fav-icon" onclick="toggleFav(this,'img/mod4.png','model')"
+                        alt="Agregar a favoritos">
+
+                    <div class="overlay">
+                        Royal Quest Sword
+                    </div>
+
+                </div>
+
+                <div class="card-project">
+
+                    <img src="img/mod5.png" alt="Cozy 3D Room">
+
+                    <img src="img/fav1.png" class="fav-icon" onclick="toggleFav(this,'img/mod5.png','model')"
+                        alt="Agregar a favoritos">
+
+                    <div class="overlay">
+                        Cozy 3D Room
+                    </div>
+
+                </div>
+
+                <div class="card-project">
+
+                    <img src="img/mod6.png" alt="Urban Vibes Skateboard">
+
+                    <img src="img/fav1.png" class="fav-icon" onclick="toggleFav(this,'img/mod6.png','model')"
+                        alt="Agregar a favoritos">
+
+                    <div class="overlay">
+                        Urban Vibes Skateboard
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="arrow right" aria-label="Siguiente">
+                &#10095;
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= ILUSTRACIONES ================= -->
+
+    <section class="carousel-section">
+
+        <h2 class="section-title">
+            ILUSTRACIONES
+        </h2>
+
+        <p class="featured-text">
+            Ilustración destacada
+        </p>
+
+        <div class="featured-image model-click">
+
+            <img src="img/il1.png" alt="Ilustración destacada" onclick="openIcebergViewer()">
+
+        </div>
+
+        <div class="carousel">
+
+            <button class="arrow left" aria-label="Anterior">
+                &#10094;
+            </button>
+
+            <div class="carousel-track">
+
+                <div class="card-project" onclick="openIcebergViewer()">
+
+                    <img src="img/il1.png" alt="Iceberg Compartido">
+
+                    <span class="click-3d">Ver en 3D</span>
+
+                    <img src="img/fav1.png" class="fav-icon"
+                        onclick="event.stopPropagation();toggleFav(this,'img/il1.png','ilus')"
+                        alt="Agregar a favoritos">
+
+                    <div class="overlay">
+                        Iceberg Compartido
+                    </div>
+
+                </div>
+
+                <div class="card-project" onclick="openMosaicViewer()">
+
+
+                    <img src="img/il2.png" alt="Mosaico Alado">
+                    <span class="click-3d">Ver en 3D</span>
+
+                    <img src="img/fav1.png" class="fav-icon"
+                        onclick="event.stopPropagation();toggleFav(this,'img/il2.png','ilus')"
+                        alt="Agregar a favoritos">
+
+                    <div class="overlay">
+                        Mosaico Alado
+                    </div>
+
+                </div>
+
+                <div class="card-project" onclick="openFocusViewer()">
+
+                    <img src="img/il3.png" alt="Focus">
+
+                    <span class="click-3d">Ver en 3D</span>
+
+                    <img src="img/fav1.png" class="fav-icon"
+                        onclick="event.stopPropagation();toggleFav(this,'img/il3.png','ilus')"
+                        alt="Agregar a favoritos">
+
+                    <div class="overlay">
+                        Focus
+                    </div>
+
+                </div>
+
+                <div class="card-project">
+
+                    <img src="img/il4.png" alt="Tucán">
+
+                    <img src="img/fav1.png" class="fav-icon" onclick="toggleFav(this,'img/il4.png','ilus')"
+                        alt="Agregar a favoritos">
+
+                    <div class="overlay">
+                        Tucán
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="arrow right" aria-label="Siguiente">
+                &#10095;
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="https://www.instagram.com/mapau.crea/" target="_blank">
+            <img src="img/instagram.png" alt="Instagram">
+        </a>
+
+        <a href="https://sketchfab.com/mariapachontofu" target="_blank">
+            <img src="img/sk.png" alt="Sketchfab">
+        </a>
+
+        <a href="https://www.behance.net/mariappachon3" target="_blank">
+            <img src="img/be.png" alt="Behance">
+        </a>
+        <img src="img/todas.png" alt="">
+
+    </footer>
+
+
+
+    <!-- SCRIPTS -->
+
+    <script src="js1.js"></script>
+
+    <script>
+
+        function openModelViewer() {
+
+            document.getElementById("modelModal").style.display = "flex";
+
+        }
+
+        function closeModelViewer() {
+
+            document.getElementById("modelModal").style.display = "none";
+
+        }
+
+        function openPhoneViewer() {
+
+            document.getElementById("phoneModal").style.display = "flex";
+
+        }
+
+        function closePhoneViewer() {
+
+            document.getElementById("phoneModal").style.display = "none";
+
+        }
+
+        function openPlantViewer() {
+
+            document.getElementById("plantModal").style.display = "flex";
+
+        }
+
+        function closePlantViewer() {
+
+            document.getElementById("plantModal").style.display = "none";
+
+        }
+
+        function openMosaicViewer() {
+
+            document.getElementById("mosaicModal").style.display = "flex";
+
+        }
+
+        function closeMosaicViewer() {
+
+            document.getElementById("mosaicModal").style.display = "none";
+
+        }
+        function openFocusViewer() {
+
+            document.getElementById("focusModal").style.display = "flex";
+
+        }
+
+        function closeFocusViewer() {
+
+            document.getElementById("focusModal").style.display = "none";
+
+        }
+
+        function openIcebergViewer() {
+
+            document.getElementById("icebergModal").style.display = "flex";
+
+        }
+
+        function closeIcebergViewer() {
+
+            document.getElementById("icebergModal").style.display = "none";
+
+        }
+
+
+
+
+    </script>
+
+</body>
+
+</html>

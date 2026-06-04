@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Ma Pau</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts (IGUAL que index) -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@700&family=Nanum+Pen+Script&family=Palanquin:wght@400;600&family=Palanquin+Dark:wght@500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOPBAR (IDÉNTICO AL INDEX) -->
+<header class="topbar">
+    <div class="nav-container">
+
+        <div class="logo">
+            <a href="index.html" style="text-decoration:none; color:inherit;">
+                MA PAU
+            </a>
+        </div>
+
+        <nav class="nav-links">
+             <a href="proyectos.html">Proyectos</a>
+             <a href="sobremi.html">Sobre mí</a>
+             <a href="contacto.html" class="active">Contacto</a>
+              <a href="fav.html">
+                <img src="img/fav.png" class="star" alt="Favoritos">
+            </a>
+        </nav>
+
+    </div>
+</header>
+
+<!-- CONTACTO -->
+<section class="contact-hero">
+
+    <h1 class="contact-title">CONTACTO</h1>
+    <p class="contact-subtitle">
+        ¿Tienes un proyecto en mente o te gustaría que trabajemos juntos? Hablemos.
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-form">
+            <form id="contactForm" action="https://formsubmit.co/mpaulapachonr@gmail.com" method="POST">
+
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+
+                <input type="text" name="name" placeholder="Nombre" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <textarea name="message" placeholder="Escribe tu mensaje" required></textarea>
+
+                <div class="checkbox-area">
+    <label class="custom-checkbox">
+        <input type="checkbox" required>
+        <span class="checkmark"></span>
+        Acepto la Política de Privacidad
+    </label>
+</div>
+
+                <button type="submit" id="submitBtn">Enviar</button>
+
+                <p class="success-message" id="successMessage">
+                    ✨ Mensaje enviado correctamente
+                </p>
+
+            </form>
+        </div>
+
+        <div class="contact-info">
+
+            <div class="info-card email-card" onclick="copyEmail()">
+                <h3>mpaulapachonr@gmail.com</h3>
+                <p>Estoy disponible para atender tus dudas, propuestas o colaboraciones.</p>
+            </div>
+
+            <div class="info-card phone-card" onclick="copyPhone()">
+                <h3>+57 3xx xxx xxx</h3>
+                <p>Envíame un mensaje y te responderé lo antes posible.</p>
+            </div>
+
+            <div class="info-card location-card" onclick="copyLocation()">
+                <h3>Cajicá - Colombia</h3>
+                <p>Trabajo desde esta ubicación, pero también desarrollo proyectos de forma remota.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER (IDÉNTICO AL INDEX) -->
+<footer class="footer">
+    <a href="https://www.instagram.com/mapau.crea/" target="_blank">
+    <img src="img/instagram.png" alt="Instagram">
+</a>
+
+<a href="https://sketchfab.com/mariapachontofu" target="_blank">
+    <img src="img/sk.png" alt="Sketchfab">
+</a>
+
+<a href="https://www.behance.net/mariappachon3" target="_blank">
+    <img src="img/be.png" alt="Behance">
+</a>
+    <img src="img/todas.png" alt="">
+</footer>
+
+<script src="js1.js"></script>
+
+</body>
+</html>

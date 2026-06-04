@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Favoritos - Ma Pau</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@700&family=Nanum+Pen+Script&family=Palanquin:wght@400;600&family=Palanquin+Dark:wght@500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= TOPBAR ================= -->
+<header class="topbar">
+    <div class="nav-container">
+
+        <div class="logo">
+            <a href="index.html" style="text-decoration:none; color:inherit;">
+                MA PAU
+            </a>
+        </div>
+
+        <nav class="nav-links">
+             <a href="proyectos.html">Proyectos</a>
+             <a href="sobremi.html">Sobre mí</a>
+             <a href="contacto.html">Contacto</a>
+             <a href="fav.html" class="active">
+                <img src="img/fav.png" class="star" alt="fav">
+             </a>
+        </nav>
+
+    </div>
+</header>
+
+
+<!-- ================= HERO FAVORITOS ================= -->
+<section class="fav-hero">
+
+    <h1 class="fav-title">FAVORITOS</h1>
+    <p class="fav-subtitle">
+        Tus ilustraciones y modelos 3D favoritos guardados en un solo lugar.
+    </p>
+
+    <div class="fav-filters">
+    <button class="fav-btn active" data-type="ilus">
+        Ilustraciones ⭐ <span id="ilusCount">0</span>
+    </button>
+
+    <button class="fav-btn" data-type="model">
+        Modelados ⭐ <span id="modelCount">0</span>
+    </button>
+</div>
+
+    <div id="favContainer" class="fav-grid"></div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <a href="https://www.instagram.com/mapau.crea/" target="_blank">
+    <img src="img/instagram.png" alt="Instagram">
+</a>
+
+<a href="https://sketchfab.com/mariapachontofu" target="_blank">
+    <img src="img/sk.png" alt="Sketchfab">
+</a>
+
+<a href="https://www.behance.net/mariappachon3" target="_blank">
+    <img src="img/be.png" alt="Behance">
+</a>
+    <img src="img/todas.png" alt="">
+</footer>
+
+<script src="fav.js"></script>
+</body>
+</html>
